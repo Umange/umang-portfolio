@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Umang Kumawat — Portfolio
 
 A responsive React portfolio built with Vite, JavaScript, and CSS.
@@ -23,3 +24,6 @@ Search the project for `YOUR_EMAIL@example.com` and replace it with your real em
 5. Click **Deploy**. Vercel will provide a public URL.
 
 You can also deploy the `dist/` folder to Netlify or GitHub Pages (with appropriate Vite base configuration).
+=======
+# umang-portfolio
+>>>>>>> 70797abd8201db859816747456ac1cebe404016e
